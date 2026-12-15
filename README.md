@@ -1,10 +1,12 @@
 <div align="center">
 
+<a href="https://pivtorak.dev"><img src="profile-banner.webp" alt="AI-First Development — Business Automation, AI Agents, Custom Software" width="100%"></a>
+
 # Andrii Pivtorak
 
 **Software Engineer · AI Systems · Industrial Automation**
 
-[![Website](https://img.shields.io/badge/Website-pivtorak.dev-0891b2?style=flat-square)](https://pivtorak.dev)
+[![Website](https://img.shields.io/badge/Website-pivtorak.dev-25351c?style=flat-square)](https://pivtorak.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Andrii%20Pivtorak-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/андрій-півторак-466164207)
 
 </div>
@@ -31,7 +33,7 @@ I work on digitalization at **LEONI** and am pursuing a master's degree in robot
 **Evidence-driven review for AI-assisted Rust development.**
 
 [![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust)](https://github.com/Pivtorak-a/AEGIS)
-[![License](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-0891b2?style=flat-square)](https://github.com/Pivtorak-a/AEGIS/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-4c692c?style=flat-square)](https://github.com/Pivtorak-a/AEGIS/blob/main/LICENSE)
 [![Status](https://img.shields.io/badge/status-preview-d97706?style=flat-square)](https://github.com/Pivtorak-a/AEGIS)
 
 A local verification toolkit that evaluates proposed changes against a reviewed Git baseline, combining policy gates, code intelligence and inspectable evidence. Human reviewers retain the merge decision.
@@ -43,7 +45,7 @@ A local verification toolkit that evaluates proposed changes against a reviewed 
 [![ENORYS — modular cognitive engine](https://raw.githubusercontent.com/Pivtorak-a/ENORYS/main/docs/assets/enorys-banner.png)](https://github.com/Pivtorak-a/ENORYS)
 
 [![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://github.com/Pivtorak-a/ENORYS)
-[![License](https://img.shields.io/badge/license-Apache%202.0-0891b2?style=flat-square)](https://github.com/Pivtorak-a/ENORYS/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-Apache%202.0-4c692c?style=flat-square)](https://github.com/Pivtorak-a/ENORYS/blob/main/LICENSE)
 [![Status](https://img.shields.io/badge/status-research%20prototype-d97706?style=flat-square)](https://github.com/Pivtorak-a/ENORYS)
 
 An experimental cognitive engine for autonomous agents and game NPCs, exploring private memory, beliefs, goals, bounded planning and explainable decisions without requiring an LLM for each action.
