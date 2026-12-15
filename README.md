@@ -30,7 +30,7 @@ I work on digitalization at **LEONI** and am pursuing a master's degree in robot
 
 ### [AEGIS](https://github.com/Pivtorak-a/AEGIS)
 
-[![AEGIS — evidence-driven review for AI-assisted Rust development](https://raw.githubusercontent.com/Pivtorak-a/AEGIS/main/docs/assets/aegis-banner.png)](https://github.com/Pivtorak-a/AEGIS)
+[![AEGIS — evidence-driven review for AI-assisted Rust development](assets/aegis-banner.png)](https://github.com/Pivtorak-a/AEGIS)
 
 **Evidence-driven review for AI-assisted Rust development.**
 
