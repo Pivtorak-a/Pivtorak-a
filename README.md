@@ -35,6 +35,7 @@ I work on digitalization at **LEONI** and am pursuing a master's degree in robot
 **Evidence-driven review for AI-assisted Rust development.**
 
 [![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust)](https://github.com/Pivtorak-a/AEGIS)
+[![Latest version](https://img.shields.io/github/v/release/Pivtorak-a/AEGIS?include_prereleases&style=flat-square&label=version)](https://github.com/Pivtorak-a/AEGIS/releases)
 [![License](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-4c692c?style=flat-square)](https://github.com/Pivtorak-a/AEGIS/blob/main/LICENSE)
 [![Status](https://img.shields.io/badge/status-preview-d97706?style=flat-square)](https://github.com/Pivtorak-a/AEGIS)
 
@@ -47,6 +48,7 @@ A local verification toolkit that evaluates proposed changes against a reviewed 
 [![ENORYS — modular cognitive engine](https://raw.githubusercontent.com/Pivtorak-a/ENORYS/main/docs/assets/enorys-banner.png)](https://github.com/Pivtorak-a/ENORYS)
 
 [![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://github.com/Pivtorak-a/ENORYS)
+[![Latest version](https://img.shields.io/github/v/release/Pivtorak-a/ENORYS?include_prereleases&style=flat-square&label=version)](https://github.com/Pivtorak-a/ENORYS/releases)
 [![License](https://img.shields.io/badge/license-Apache%202.0-4c692c?style=flat-square)](https://github.com/Pivtorak-a/ENORYS/blob/main/LICENSE)
 [![Status](https://img.shields.io/badge/status-research%20prototype-d97706?style=flat-square)](https://github.com/Pivtorak-a/ENORYS)
 
